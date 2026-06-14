@@ -30,7 +30,7 @@ I am referring "USB_PD_R3.2_V1.2_2026_05_20" for this page.
 ### Minimum bulk capacitor value to be used would be 10uF or 120uF (based on discrete or shared power supply)
 <img width="787" height="277" alt="image" src="https://github.com/user-attachments/assets/5470f641-dba7-4e05-83b9-4c199aa7be5a" />
 
-### 
+### There is more requirements for the switching of the voltage, overshoot, undershoot and all other things > Chapter 4.2 onwards in the spec doc
 
 ### NOTE
 1. If USB cable doesn't have e-marker chip then even if source and sink supports higher power, it will deliver max 60W (20V/3A)
