@@ -31,13 +31,20 @@ A node can be a device or host
 * Provides attachment points
 ### Device
 Devices can be one of the following:
-#### USB Hub
-This provides additional attachment points
-Maximum 7 ports can be given out from the hub
-#### Functions
-This provides capabilities to the system
+#### 1. USB Hub
+* This provides additional attachment points
+* Maximum 7 ports can be given out from the hub
+#### 2. Functions
+* This provides capabilities to the system
 
 ## Electrical Requirements
 * Differential signals should be routed for 90-ohm differential
 * It uses NRZI encoding
 * Voltage swing on differential lines are 400mV
+
+## PISI Requirements
+* Check for 90-ohm differential [the differential TDR set to 400 ps]
+* Eye patterns as per the spec (check Figure 7-12 onwards)
+<img width="595" height="290" alt="image" src="https://github.com/user-attachments/assets/509239f0-1643-43e2-8993-676998180640" />
+* P & N length matching should be less than 100ps
+* Trace capacitance should be less than 10pF
