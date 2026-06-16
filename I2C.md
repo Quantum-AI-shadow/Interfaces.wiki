@@ -1,5 +1,8 @@
 I2C is handled by NXP => https://www.nxp.com/docs/en/user-guide/UM10204.pdf
 
+<img width="848" height="517" alt="image" src="https://github.com/user-attachments/assets/ad08b06b-9ce2-49e6-b8a6-714053daff22" />
+
+
 # Signals
 1. SCL : Clock Signal
 2. SDA : Data Signal
